@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /playbook.html
+Disallow: /uploader.html
+Disallow: /scripts/
+Disallow: /tiktok-blueprint/
+
+Sitemap: https://chrisstas69-cyber.github.io/lights-toys-action/sitemap.xml
