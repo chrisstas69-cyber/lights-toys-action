@@ -425,6 +425,44 @@
           </div>
         </div>
 
+        <!-- Back-Office Video Factory: ContentForge + 3-Bot Roster -->
+        <div class="bg-slate-900 border border-purple-500/40 rounded-3xl p-6 md:p-8 space-y-4">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <span class="bg-purple-500/20 text-purple-300 text-xs font-extrabold px-3 py-1 rounded-full">BACK-OFFICE VIDEO FACTORY</span>
+            <a href="http://localhost:3002" target="_blank" class="text-[11px] text-cyan-400 hover:underline font-bold">
+              <i class="fas fa-film mr-1"></i>Open ContentForge (:3002)
+            </a>
+          </div>
+          <h3 class="text-xl font-extrabold">ContentForge + 3-Bot TikTok Shop Pipeline</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Keep <code class="text-cyan-300">lights-toys-action</code> lightweight as your static storefront, and run your back-office video factory at <code class="text-cyan-300">~/projects/content-forge-v3</code> (<code class="text-cyan-300">http://localhost:3002</code>):
+          </p>
+          <div class="space-y-2.5 text-xs text-slate-300 leading-relaxed">
+            <div class="bg-slate-950 p-3.5 rounded-2xl border border-slate-800">
+              <div class="font-bold text-cyan-400 mb-1">🤖 Bot 1: <code class="text-white">toy-product-scout.md</code> (Hermes)</div>
+              <p class="text-slate-400">Located at <code class="text-slate-300">~/.hermes/skills/lights-toys-action/</code>. Picks 1 product from <code class="text-slate-300">shopify_products_import.csv</code> or a TikTok Shop Affiliate winner (300+ stock + active GMV Max ads) and outputs a <strong>1-page Product Angle Sheet + 15s shot list</strong>.</p>
+            </div>
+            <div class="bg-slate-950 p-3.5 rounded-2xl border border-slate-800">
+              <div class="font-bold text-pink-400 mb-1">🎬 Bot 2: ContentForge (<code class="text-white">http://localhost:3002</code>)</div>
+              <ul class="text-slate-400 space-y-1 list-disc list-inside">
+                <li><strong>Trends → YouTube Outlier Scout:</strong> Scan <code class="text-slate-300">viral kids toys, LED glow toys, tiktok shop toys</code> for 10x–40x breakout videos → send to Viral Studio.</li>
+                <li><strong>Viral Studio (<code>?tab=studio</code>) &amp; Hook Vault (<code>?tab=vault</code>):</strong> 5 Parent Problem-Solver hooks + 4-col production grid + Comment-to-DM triggers.</li>
+                <li><strong>Upload &amp; Edit (<code>?tab=upload</code>):</strong> Drop 15s iPhone clips → auto-trim silences, burn Whisper captions, apply <strong>LIGHTS TOYS ACTION</strong> Brand Kit watermark, export 9:16 MP4.</li>
+                <li><strong>Video Library (<code>?tab=library</code>):</strong> 1-click <strong>Remove BG</strong> (local RobustVideoMatting MPS), 1-click <strong>+ AI SFX</strong> (local MMAudio), and <strong>Publish</strong> bundle.</li>
+                <li><strong>AI Generate (<code>?tab=generate</code>):</strong> Free local ComfyUI (<code class="text-slate-300">:8188</code>) B-roll/cards + optional HeyGen AI Avatar.</li>
+              </ul>
+            </div>
+            <div class="bg-slate-950 p-3.5 rounded-2xl border border-slate-800">
+              <div class="font-bold text-amber-400 mb-1">📺 Bot 3: <code class="text-white">live-show-planner.md</code> (Hermes)</div>
+              <p class="text-slate-400">Generates a <strong>1-page 5-minute flash-deal run-of-show</strong> for folding-table TikTok Lives and weekend NY street fairs (Seaford, Jones Beach, Eisenhower Park, Bellmore).</p>
+            </div>
+            <div class="bg-slate-950 p-3.5 rounded-2xl border border-emerald-500/30">
+              <div class="font-bold text-emerald-400 mb-1">⚡ Daily Production Loop</div>
+              <p class="text-slate-300">Run <code class="text-cyan-300">toy-product-scout</code> in Hermes → paste angle into ContentForge Viral Studio → film 15s demo on folding table → drop into Upload &amp; Edit → export 9:16 MP4 → post to TikTok Shop with the <strong>orange product basket</strong> (and optionally add finished clips to <code class="text-cyan-300">videos.html</code>).</p>
+            </div>
+          </div>
+        </div>
+
         <!-- Imported Blueprint Files Box -->
         <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6">
           <h3 class="text-lg font-extrabold mb-2 flex items-center gap-2">
@@ -614,7 +652,7 @@
             <li><strong>Video 2 (Afternoon):</strong> Problem-Solving / Relatable Skit (20–45 seconds). E.g., <em>"When your kid is invited to 3 birthday parties this weekend and you need a $20 gift that looks like $60..."</em></li>
             <li><strong>Video 3 (Evening):</strong> <strong>Faceless 5-Slide Photo Carousel</strong> using your cleaned Happy Toys WhatsApp &amp; home plushie photos with bold text hooks ($7K/day slideshow format!).</li>
             <li><strong>Double Down Rule:</strong> The moment a toy video gets traction or followers, stop random testing and immediately post <strong>5 variations of that exact toy</strong>!</li>
-            <li>Open <strong>CapCut Desktop</strong>, click <em>Auto-Captions</em>, select animated word-bounce style, export, and tag your product via <strong>Add Link > Product</strong>.</li>
+            <li>Open <strong>ContentForge Upload &amp; Edit</strong> (<code class="text-cyan-300">http://localhost:3002/?tab=upload</code>) or CapCut: auto-trim silences, burn Whisper captions, apply your <strong>LIGHTS TOYS ACTION</strong> Brand Kit watermark, add 1-click <strong>+ AI SFX</strong> / <strong>Remove BG</strong> in Video Library (<code class="text-cyan-300">?tab=library</code>), export 9:16 MP4, and post to TikTok Shop with the <strong>orange product basket</strong>!</li>
           </ol>
         `
       },
@@ -654,6 +692,7 @@
           <ol class="list-decimal list-inside space-y-2 text-xs text-slate-300 leading-relaxed">
             <li>Set up your 6-foot tabletop station with your electric neon logo banner and 10–15 hero toys on display.</li>
             <li>Schedule two 1-to-2 hour live streams per week (e.g., Tuesday evening & Saturday afternoon).</li>
+            <li><strong>Run Bot 3 (<code class="text-cyan-300">live-show-planner.md</code>):</strong> Use Hermes (<code class="text-cyan-300">~/.hermes/skills/lights-toys-action/live-show-planner.md</code>) to generate a 1-page 5-minute flash-deal run-of-show before you go live.</li>
             <li>Pin your top 3 products in the live showcase shopping cart.</li>
             <li><strong>Green Screen Promo Banner:</strong> Upload a transparent PNG promo banner (e.g., <em>"LIVE FLASH DEAL — 3-PACK 15% OFF"</em>) as a TikTok Live green screen overlay across the top of your stream.</li>
             <li>Run <strong>5-Minute Flash Deals</strong> (e.g., <em>"Next 10 orders get a free mini LED fidget toy included in their box!"</em>).</li>

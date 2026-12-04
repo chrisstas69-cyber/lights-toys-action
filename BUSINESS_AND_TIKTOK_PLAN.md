@@ -169,3 +169,31 @@ Because Happy Toys is 1 hour away and you can go **Monday, Wednesday, and Friday
      > **Want 15% OFF your next toy or birthday bundle?**
      > **Visit LightsToysAction.com • Use Code: TIKTOK15**
      > *(We have access to 1,000+ toys in NY—message us on the site to request ANY character!)*
+
+---
+
+## 7. Back-Office Video Factory: ContentForge & 3-Bot TikTok Shop Workflow
+
+*(Architecture note: `lights-toys-action` remains our lightweight static storefront & Playbook; **ContentForge** lives separately at `~/projects/content-forge-v3` and runs locally at `http://localhost:3002` as our back-office AI video factory.)*
+
+### A. ContentForge Back-Office Video Factory (`http://localhost:3002`)
+1. **Trends → YouTube Outlier Scout:** Scan niche keywords (`viral kids toys, LED glow toys, tiktok shop toys`) to spot breakout **10x–40x** outlier videos and send them straight to Viral Studio.
+2. **Viral Studio (`?tab=studio`) & Hook Vault (`?tab=vault`):** Generate **5 "Parent Problem-Solver" hooks** (*Screen-Time Fix, Event Price Saver, Birthday Gift Budget*) + a **4-column production grid** + **Comment-to-DM triggers**.
+3. **Upload & Edit (`?tab=upload`):** Drop raw 15s iPhone toy demo clips filmed on the folding table → auto-trim silences, burn **Whisper captions**, apply the **`LIGHTS TOYS ACTION` Brand Kit watermark**, and export **9:16 vertical MP4s**.
+4. **Video Library (`?tab=library`):**
+   - 1-click **Remove BG** (local RobustVideoMatting on Apple Silicon MPS)
+   - 1-click **+ AI SFX** (local MMAudio sound effects)
+   - **Publish Bundle** (downloads 9:16 MP4 + copies ready-to-paste caption & hashtags for TikTok Shop)
+5. **AI Generate (`?tab=generate`):** Free local **ComfyUI (`:8188`)** for product B-roll & cards, plus optional **HeyGen AI Avatar**.
+
+### B. The 3-Bot Roster (Hermes Skills at `~/.hermes/skills/lights-toys-action/`)
+* **Bot 1 (`toy-product-scout.md`):** Picks 1 product from `shopify_products_import.csv` or a TikTok Shop Affiliate winner (**300+ stock + active GMV Max ads**) and outputs a **1-page Product Angle Sheet + 15s shot list** to paste into ContentForge Viral Studio.
+* **Bot 2 (ContentForge `http://localhost:3002`):** Scripts, edits, captions, adds AI SFX / background removal, and exports the finished **9:16 MP4** for TikTok Shop.
+* **Bot 3 (`live-show-planner.md`):** Generates a **1-page 5-minute flash-deal run-of-show** for folding-table TikTok Lives and weekend NY street fairs (*Seaford, Jones Beach, Eisenhower Park, Bellmore*).
+
+### C. Daily TikTok Shop Production Loop
+1. Run `toy-product-scout` in Hermes → get today's 1-page Angle Sheet & 15s shot list.
+2. Paste angle into **ContentForge Viral Studio** (`http://localhost:3002/?tab=studio`) to lock hooks & script.
+3. Film a **15s demo** on your folding table (4K 30fps, `-0.3` to `-1.0` exposure for LED toys).
+4. Drop the raw clip into **ContentForge Upload & Edit** (`?tab=upload`) → auto-trim, Whisper captions, `LIGHTS TOYS ACTION` watermark, `+ AI SFX` / `Remove BG` in Library (`?tab=library`).
+5. Export **9:16 MP4** + Publish Bundle → post to **TikTok Shop** with the **orange product basket** (and optionally add finished clips to [videos.html](file:///Users/stassm4/Archive/desktop-2026/03%20Business/Lights%20Toys%20Action/website/videos.html)).
