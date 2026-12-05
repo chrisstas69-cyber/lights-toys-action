@@ -197,3 +197,22 @@ Because Happy Toys is 1 hour away and you can go **Monday, Wednesday, and Friday
 3. Film a **15s demo** on your folding table (4K 30fps, `-0.3` to `-1.0` exposure for LED toys).
 4. Drop the raw clip into **ContentForge Upload & Edit** (`?tab=upload`) → auto-trim, Whisper captions, `LIGHTS TOYS ACTION` watermark, `+ AI SFX` / `Remove BG` in Library (`?tab=library`).
 5. Export **9:16 MP4** + Publish Bundle → post to **TikTok Shop** with the **orange product basket** (and optionally add finished clips to [videos.html](file:///Users/stassm4/Archive/desktop-2026/03%20Business/Lights%20Toys%20Action/website/videos.html)).
+
+
+---
+
+## 8. Your Simple Daily Cheat Sheet (How to Run Everything)
+
+### Automated Schedule (Runs Automatically on Your Mac)
+* **8:30 AM Daily (Hermes Bot 1):** Picks a toy from `~/Desktop/04 Projects/TikTok Shop/shopify_products_import.csv` and saves today's Product Angle Sheet to:
+  `~/Desktop/04 Projects/TikTok Shop/Morning Briefs/drafts/`
+* **Friday 6:00 PM (Hermes Bot 3):** Generates your weekend Live & NY street fair flash-deal run-of-show in the same `drafts/` folder.
+
+### Your 4-Step Daily Routine
+1. **Read Today's Brief:** Open `~/Desktop/04 Projects/TikTok Shop/Morning Briefs/drafts/` and check today's 3 hooks + 15-second shot list.
+2. **Generate Script (Optional):** Open `http://localhost:3002/?tab=studio` (or tell Antigravity/Hermes: *"Write a TikTok script for [Toy Name]"* — they control ContentForge directly via the `contentforge` MCP!).
+3. **Film 15 Seconds on Your Folding Table:** Shoot the quick toy demo on your iPhone.
+4. **Edit & Export in ContentForge:**
+   * Drop your clip into `http://localhost:3002/?tab=upload` (auto-trims silence, burns Whisper captions, adds your watermark).
+   * In **Video Library** (`?tab=library`), optionally click **Remove BG** or **+ AI SFX**.
+   * Click **Publish** to download your **9:16 MP4** and copy your caption + hashtags for TikTok Shop.
