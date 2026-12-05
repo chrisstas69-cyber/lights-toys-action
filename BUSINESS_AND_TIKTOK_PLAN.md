@@ -216,3 +216,19 @@ Because Happy Toys is 1 hour away and you can go **Monday, Wednesday, and Friday
    * Drop your clip into `http://localhost:3002/?tab=upload` (auto-trims silence, burns Whisper captions, adds your watermark).
    * In **Video Library** (`?tab=library`), optionally click **Remove BG** or **+ AI SFX**.
    * Click **Publish** to download your **9:16 MP4** and copy your caption + hashtags for TikTok Shop.
+
+
+---
+
+## 9. LiveStage App Option (Stream Once → Repurpose Into 5+ Clips)
+
+*(Architecture rule: **LiveStage** stays separate on its own repo/Vercel deployment — do NOT merge it into ContentForge or this static storefront.)*
+
+### How LiveStage Fits Into Lights Toys Action
+1. **Option A — TikTok Native Live (Direct Basket Sales):** Go Live on TikTok with your folding table when selling directly via the attached orange TikTok Shop product basket.
+2. **Option B — LiveStage App ():** Use LiveStage for hosted multi-platform / web live shows, interactive demos, or street-fair event broadcasts, and **record the 10–20 minute session as an MP4**.
+3. **Turn 1 Live Recording Into a Week of ContentForge Clips:**
+   * Drop the LiveStage recording into **ContentForge** (`http://localhost:3002/?tab=upload`).
+   * ContentForge transcribes the stream via Whisper.
+   * Click **Repurpose** in **Video Library** (`?tab=library`) to automatically extract the **top 5 moments** as **9:16 vertical clips** with captions and your `LIGHTS TOYS ACTION` watermark.
+   * *(Compliance note: When posting repurposed clips onto TikTok Shop, remove any off-platform links/QR overlays and attach the matching orange TikTok Shop product basket.)*
