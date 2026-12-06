@@ -198,7 +198,6 @@ Because Happy Toys is 1 hour away and you can go **Monday, Wednesday, and Friday
 4. Drop the raw clip into **ContentForge Upload & Edit** (`?tab=upload`) → auto-trim, Whisper captions, `LIGHTS TOYS ACTION` watermark, `+ AI SFX` / `Remove BG` in Library (`?tab=library`).
 5. Export **9:16 MP4** + Publish Bundle → post to **TikTok Shop** with the **orange product basket** (and optionally add finished clips to [videos.html](file:///Users/stassm4/Archive/desktop-2026/03%20Business/Lights%20Toys%20Action/website/videos.html)).
 
-
 ---
 
 ## 8. Your Simple Daily Cheat Sheet (How to Run Everything)
@@ -217,7 +216,6 @@ Because Happy Toys is 1 hour away and you can go **Monday, Wednesday, and Friday
    * In **Video Library** (`?tab=library`), optionally click **Remove BG** or **+ AI SFX**.
    * Click **Publish** to download your **9:16 MP4** and copy your caption + hashtags for TikTok Shop.
 
-
 ---
 
 ## 9. LiveStage App Option (Stream Once → Repurpose Into 5+ Clips)
@@ -226,9 +224,30 @@ Because Happy Toys is 1 hour away and you can go **Monday, Wednesday, and Friday
 
 ### How LiveStage Fits Into Lights Toys Action
 1. **Option A — TikTok Native Live (Direct Basket Sales):** Go Live on TikTok with your folding table when selling directly via the attached orange TikTok Shop product basket.
-2. **Option B — LiveStage App ():** Use LiveStage for hosted multi-platform / web live shows, interactive demos, or street-fair event broadcasts, and **record the 10–20 minute session as an MP4**.
+2. **Option B — LiveStage App:** Use LiveStage for hosted multi-platform / web live shows, interactive demos, or street-fair event broadcasts, and **record the 10–20 minute session as an MP4**.
 3. **Turn 1 Live Recording Into a Week of ContentForge Clips:**
    * Drop the LiveStage recording into **ContentForge** (`http://localhost:3002/?tab=upload`).
    * ContentForge transcribes the stream via Whisper.
    * Click **Repurpose** in **Video Library** (`?tab=library`) to automatically extract the **top 5 moments** as **9:16 vertical clips** with captions and your `LIGHTS TOYS ACTION` watermark.
    * *(Compliance note: When posting repurposed clips onto TikTok Shop, remove any off-platform links/QR overlays and attach the matching orange TikTok Shop product basket.)*
+
+---
+
+## 10. Cruva Creators & "Sweet Spot" GMV Max Strategy *(Tim Sanchez-Vega 13-Min Playbook + P.Louise Case Study)*
+
+### A. Do You Need Cruva Right Now?
+* **Creator / Affiliate Side (`creators.cruva.com`) — YES (100% Free):** No paid subscription needed. Use it immediately to spy on top products, check which videos have the **"ad" tag** (proving GMV Max spend), pull **AI video breakdowns** (hook, script, structure, hashtags), and do **2-click Meta repurposing** (pushing your TikTok videos onto Facebook/Instagram for passive Meta affiliate commissions).
+* **Brand / Seller Meta Ads Side (`cruva.com` P.Louise Model) — WAIT UNTIL SCALE:** P.Louise's \$2.4M Meta Ads case study (6.4x ROAS on \$380K+ ad spend) relies on already having **20,000+ affiliate creator videos** and a large paid Meta ad budget. Wait until you have dozens of affiliates promoting your own Happy Toys products before paying for Cruva's brand Meta Ads suite.
+
+### B. The "Sweet Spot" Product Filter (Avoid the Top 10 Trap)
+* **Skip the Top 10:** Everyone spies on the Top 10 items, flooding them with thousands of competing videos.
+* **Target Top 100–300 Products in the Sweet Spot:**
+  1. **Proven Demand:** 10,000+ units sold.
+  2. **Low Creator Competition:** Fewer creators/videos (e.g., 160–660 videos instead of 10,000+).
+  3. **Active GMV Max Ad Spend:** Look for the **"ad" tag** on top-performing videos inside Cruva Creators / Kalodata—meaning the brand is actively paying to push winning creator videos.
+
+### C. The 4-Part "Sitting in the Car" Viral Structure
+1. **Problem + Solution Hook:** Call out a relatable buying pain point immediately (*"If you don't want to get your kid a boring gift this year..."*).
+2. **Social Proof + Value:** Highlight high demand and affordability.
+3. **Scarcity / Urgency:** Note limited stock or upcoming price changes.
+4. **Direct Cart CTA + Seasonal Timing:** Point directly to the orange TikTok Shop basket tied to the current holiday/event.
