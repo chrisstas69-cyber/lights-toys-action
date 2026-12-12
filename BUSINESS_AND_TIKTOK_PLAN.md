@@ -251,3 +251,11 @@ Because Happy Toys is 1 hour away and you can go **Monday, Wednesday, and Friday
 2. **Social Proof + Value:** Highlight high demand and affordability.
 3. **Scarcity / Urgency:** Note limited stock or upcoming price changes.
 4. **Direct Cart CTA + Seasonal Timing:** Point directly to the orange TikTok Shop basket tied to the current holiday/event.
+
+---
+
+## 11. Things to Do Eventually (Once Sales Are Rolling)
+* **Unified 1-Key Auto-Posting (Blotato / Ayrshare / Upload-Post):** Connect 1 API key inside ContentForge (`http://localhost:3002`) so finished 9:16 clips auto-post across TikTok, Instagram Reels, Facebook Reels, and YouTube Shorts without fighting 4 separate developer app audits.
+* **Custom TikTok Shop Seller MCP (`partner.tiktokshop.com`):** Build right after IRS 147C approval to pull open orders, generate Mon/Wed/Fri Maspeth pickup lists, and print 4x6 labels.
+* **`Elevate & Edit` Workspace:** Onboard your daughter's organizing & cleaning business on `?workspace=elevate` over Tailscale once Lights Toys Action is generating steady revenue.
+* **China Sourcing Trip & Paid APIs:** Export your ContentForge Spy Vault shortlist for your New Year China trip, and hold off on paid Cruva Brand Meta Ads or RapidAPI 1688/Alibaba feeds until product winners are proven.
